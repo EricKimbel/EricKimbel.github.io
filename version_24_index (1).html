@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="en" class="smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kimbel Law Offices — Owner &amp; Founder | Counsel for Complex Business, Energy &amp; Construction Disputes</title>
+<meta name="description" content="Kimbel Law Offices provides bespoke legal, project, and consulting services in complex business, construction, energy, federal-contracting, and technology matters — and in high-value private disputes. More than 25 years of trial-tested judgment. Licensed in Pennsylvania, Texas, and West Virginia." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#f3f7fc" />
+
+<!-- Social / Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Kimbel Law Offices — Owner &amp; Founder | Counsel for Complex Disputes &amp; Deals" />
+<meta property="og:description" content="Bespoke counsel in complex business, construction, energy, federal-contracting, and technology matters — and the private disputes that demand discretion. 25+ years of trial-tested judgment. PA · TX · WV." />
+<meta property="og:site_name" content="Kimbel Law Offices" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kimbel Law Offices — Owner &amp; Founder | Counsel for Complex Disputes &amp; Deals" />
+<meta name="twitter:description" content="Bespoke counsel in complex business, construction, energy, federal-contracting, and technology matters. 25+ years of trial-tested judgment. PA · TX · WV." />
+
+<!-- Inline "K" monogram favicon (self-contained, navy + gold) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23002868'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23c8951e' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='600' fill='%23ffffff' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
+
+<!-- No-JS-safe progressive enhancement flag (set before paint) -->
+<script>document.documentElement.classList.add('js');</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================
+   KIMBEL LAW OFFICES — "Civic Counsel" design tokens
+   Classic American blue: patriotic without being literal.
+   Light surfaces + deep-navy ink + royal-blue accent, with
+   gold, brick-red, cream & slate as supporting notes.
+   Every text pair meets WCAG 2.1 AA contrast.
+   ============================================================ */
+:root{
+  /* surfaces — light, cool */
+  --paper:#f3f7fc;        /* page background */
+  --white:#ffffff;
+  --band:#e9f2fc;         /* light-blue band */
+  --band-2:#e0ebf8;       /* slightly deeper blue band */
+  --card:#eef4fc;         /* soft-blue card fill */
+  --cream:#efe8da;        /* warm cream (footer) */
+  --line:#d6e3f2;         /* cool hairline */
+  --line-2:#c2d5ec;       /* stronger cool hairline */
+  --card-line:#dbe7f5;
+
+  /* ink / text (all AA on the light surfaces above) */
+  --navy:#002868;         /* headings (Old Glory navy) */
+  --ink:#132a4d;          /* strong body text */
+  --body:#2f3d4d;         /* body text */
+  --muted:#4c5a6b;        /* muted text (>=4.5:1) */
+  --faint:#556579;        /* small labels (>=4.5:1) */
+
+  /* primary accent: blue */
+  --blue:#1565c0;         /* decorative fills, dots, bullets */
+  --blue-mid:#1560bd;     /* icons / graphical objects (>=3:1) */
+  --blue-ink:#124a94;     /* blue TEXT (>=4.5:1 on light) */
+  --blue-soft:#dbe8f8;    /* light-blue chip fill */
+
+  /* supporting accents (used sparingly) */
+  --gold:#c8951e;         /* warm decorative (eyebrow tick, stats) */
+  --gold-ink:#7d5b0d;     /* gold text (>=4.5:1 on light bands) */
+  --red:#c1380a;          /* brick-red signature accent */
+  --red-ink:#a82f08;
+
+  --danger:#b3271b;       /* form error text (AA on light) */
+  --focus:#0a357f;        /* focus ring (high-contrast on light) */
+
+  --serif:'Fraunces', Georgia, 'Times New Roman', serif;
+  --sans:'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --maxw:1200px;
+  --pad-section: clamp(4.5rem, 9vw, 8rem);
+
+  --shadow-sm:0 12px 28px -20px rgba(10,30,70,.30);
+  --shadow:0 26px 55px -34px rgba(10,30,70,.34);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html.smooth{scroll-behavior:smooth}
+html{scroll-padding-top:88px}
+body{
+  font-family:var(--sans);
+  background:var(--paper);
+  color:var(--body);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+::selection{background:var(--blue);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+main:focus{outline:none}
+
+/* ---------- accessibility: skip link ---------- */
+.skip{
+  position:absolute;left:.75rem;top:-4rem;z-index:200;
+  background:var(--navy);color:#fff;font-weight:600;font-size:.9rem;
+  padding:.7rem 1.1rem;border-radius:4px;transition:top .2s ease;
+}
+.skip:focus{top:.75rem}
+
+/* ---------- shared layout ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.section{padding:var(--pad-section) 0;position:relative}
+.section--white{background:var(--white)}
+.section--sand{background:var(--band)}
+.section--cool{background:var(--band-2)}
+
+/* ---------- typography ---------- */
+.display{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.012em}
+.eyebrow{
+  font-family:var(--sans);
+  font-size:.74rem;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;
+  color:var(--blue-ink);
+  display:inline-flex;align-items:center;gap:.7rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);display:inline-block}
+.section-head{max-width:62ch}
+.section-head h2{font-size:clamp(1.9rem,3.3vw,3rem);margin:.9rem 0 0;color:var(--navy)}
+.lead{color:var(--muted);font-size:1.06rem;margin-top:1.1rem;max-width:62ch}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:60;
+  border-bottom:1px solid transparent;
+  transition:background .35s ease, border-color .35s ease, backdrop-filter .35s ease;
+}
+.site-header.scrolled{
+  background:rgba(243,247,252,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:80px}
+.brand{display:flex;align-items:center;gap:.85rem;padding:.25rem}
+.monogram{
+  width:44px;height:44px;flex:0 0 auto;
+  display:grid;place-items:center;border-radius:50%;
+  border:1.5px solid var(--blue-mid);
+  font-family:var(--serif);font-weight:600;font-size:1.25rem;color:var(--blue-ink);
+  background:radial-gradient(120% 120% at 30% 20%, rgba(21,101,192,.16), transparent 62%);
+}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-name .n{font-family:var(--serif);font-weight:600;font-size:1.2rem;letter-spacing:.05em;color:var(--navy)}
+.brand-name .t{font-size:.64rem;letter-spacing:.26em;text-transform:uppercase;color:var(--blue-ink);margin-top:.34rem;font-weight:700}
+
+.nav{display:flex;align-items:center;gap:2rem}
+.nav a.link{font-size:.88rem;font-weight:600;color:var(--muted);letter-spacing:.01em;transition:color .2s;position:relative;padding:.6rem 0}
+.nav a.link:hover{color:var(--navy)}
+.nav a.link::after{content:"";position:absolute;left:0;bottom:.3rem;height:2px;width:0;background:var(--blue-mid);transition:width .25s ease}
+.nav a.link:hover::after{width:100%}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--sans);font-weight:700;font-size:.88rem;letter-spacing:.01em;
+  padding:.85rem 1.4rem;border-radius:3px;cursor:pointer;border:1.5px solid transparent;
+  transition:transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+  white-space:nowrap;min-height:44px;
+}
+.btn-gold{background:linear-gradient(180deg,#1e6fd0,#155cae);color:#fff;box-shadow:0 10px 24px -12px rgba(21,101,192,.55)}
+.btn-gold:hover{background:linear-gradient(180deg,#1a63bd,#124f96);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line-2);color:var(--navy);background:transparent}
+.btn-ghost:hover{border-color:var(--blue-mid);color:var(--blue-ink)}
+.btn .ico{width:16px;height:16px}
+
+.menu-toggle{display:none;background:none;border:1.5px solid var(--line-2);border-radius:4px;color:var(--navy);cursor:pointer;padding:.45rem;min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.menu-toggle svg{width:24px;height:24px}
+
+/* mobile drawer */
+.drawer{position:fixed;inset:80px 0 auto 0;z-index:55;background:rgba(243,247,252,.98);border-bottom:1px solid var(--line);
+  transform:translateY(-120%);transition:transform .4s cubic-bezier(.16,1,.3,1);backdrop-filter:blur(12px)}
+.drawer.open{transform:translateY(0)}
+.drawer a{display:block;padding:1rem clamp(1.25rem,4vw,2.5rem);border-top:1px solid var(--line);color:var(--navy);font-weight:600}
+.drawer a:first-child{border-top:0}
+.drawer a:hover{color:var(--blue-ink);background:rgba(21,101,192,.05)}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  position:relative;overflow:hidden;
+  padding-top:clamp(9rem,16vw,12rem);
+  padding-bottom:clamp(5rem,10vw,8rem);
+  background:
+    radial-gradient(90% 120% at 82% 0%, rgba(21,101,192,.14), transparent 55%),
+    radial-gradient(70% 90% at 0% 100%, rgba(143,168,188,.22), transparent 60%),
+    linear-gradient(180deg,#f7fafe 0%, #f3f7fc 60%, #edf3fb 100%);
+}
+/* engraved blueprint motif (very subtle, navy) */
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23002868' stroke-width='0.5' stroke-opacity='0.05'%3E%3Cpath d='M0 60h120M60 0v120'/%3E%3Cpath d='M0 0h120v120H0z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:120px 120px;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 78%);
+          mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 78%);
+}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.55fr .9fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.65rem;
+  font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-ink);
+  border:1.5px solid rgba(21,101,192,.4);background:rgba(21,101,192,.1);
+  padding:.5rem .9rem;border-radius:3px;margin-bottom:1.6rem;
+}
+.hero-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.hero h1{font-size:clamp(2.4rem,5.1vw,4.15rem);color:var(--navy);max-width:16ch}
+.hero h1 em{font-style:italic;color:var(--blue-ink);font-weight:600}
+.hero p.sub{color:var(--body);font-size:clamp(1.04rem,1.4vw,1.2rem);margin-top:1.5rem;max-width:54ch;line-height:1.7}
+.hero-cta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem}
+.hero-cta .btn{padding:.95rem 1.7rem;font-size:.92rem}
+
+/* hero side card — credentials plate */
+.plate{
+  border:1px solid var(--card-line);background:var(--white);
+  border-radius:8px;padding:1.9rem;
+  box-shadow:var(--shadow);
+}
+.plate .plate-ey{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-ink);font-weight:700}
+.plate ul{list-style:none;margin-top:1.1rem;display:grid;gap:1.05rem}
+.plate li{display:grid;grid-template-columns:34px 1fr;gap:.9rem;align-items:start;font-size:.9rem;color:var(--body)}
+.plate li .ico{width:32px;height:32px;padding:7px;border-radius:9px;background:var(--blue-soft);color:var(--blue-mid);box-sizing:border-box;margin-top:1px}
+.plate li strong{color:var(--navy);font-weight:700;display:block;font-size:.94rem}
+.plate li span.s{color:var(--muted);font-size:.83rem;display:block;margin-top:.1rem}
+
+/* ============================================================
+   TRUST STRIP
+   ============================================================ */
+.trust{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust .wrap{padding-top:2.4rem;padding-bottom:2.4rem}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;list-style:none}
+.trust-item{text-align:center;padding:.4rem .6rem;position:relative}
+.trust-item + .trust-item::before{content:"";position:absolute;left:0;top:14%;height:72%;width:1px;background:var(--line-2)}
+.trust-item .k{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,2.4vw,2rem);color:var(--gold-ink);line-height:1}
+.trust-item .k.navy{color:var(--navy)}
+.trust-item .l{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.6rem;line-height:1.5}
+
+/* ============================================================
+   DIFFERENCE PILLARS  (white section, soft-blue cards)
+   ============================================================ */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.2rem;list-style:none}
+.pillar{border:1px solid var(--card-line);background:var(--card);
+  padding:2.1rem 1.9rem;border-radius:8px;position:relative;transition:border-color .3s,transform .3s,box-shadow .3s}
+.pillar:hover{border-color:rgba(21,101,192,.5);transform:translateY(-3px);box-shadow:var(--shadow)}
+.pillar .idx{font-family:var(--serif);font-size:.9rem;color:var(--blue-ink);letter-spacing:.08em}
+.pillar .p-ico{width:54px;height:54px;padding:14px;border-radius:14px;background:var(--blue-soft);color:var(--blue-mid);box-sizing:border-box;margin:1rem 0 1.1rem;transition:background .3s ease,color .3s ease,transform .3s ease}
+.pillar:hover .p-ico{transform:scale(1.06)}
+.pillar h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--navy);margin-bottom:.7rem}
+.pillar p{color:var(--body);font-size:.94rem;line-height:1.7}
+
+/* ============================================================
+   PRACTICE AREAS  (blue band, white cards, red signature bar)
+   ============================================================ */
+.pa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3.2rem;list-style:none}
+.pa-card{
+  background:var(--white);border:1px solid var(--card-line);border-radius:8px;padding:2rem 1.8rem;
+  transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;position:relative;overflow:hidden;
+}
+.pa-card::after{content:"";position:absolute;left:0;top:0;height:100%;width:3px;background:var(--red);transform:scaleY(0);transform-origin:top;transition:transform .35s ease}
+.pa-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-2)}
+.pa-card:hover::after{transform:scaleY(1)}
+.pa-ico{width:52px;height:52px;padding:13px;border-radius:14px;background:var(--blue-soft);color:var(--blue-mid);box-sizing:border-box;transition:background .3s ease,color .3s ease,transform .3s ease}
+.pa-card:hover .pa-ico{transform:scale(1.06)}
+.pa-card h3{font-family:var(--serif);font-weight:600;font-size:1.26rem;color:var(--navy);margin:1.1rem 0 .6rem}
+.pa-card p{color:var(--body);font-size:.92rem;line-height:1.65}
+.pa-card ul{list-style:none;margin-top:.9rem;display:grid;gap:.5rem}
+.pa-card ul li{font-size:.85rem;color:var(--muted);padding-left:1.15rem;position:relative;line-height:1.5}
+.pa-card ul li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--blue);border-radius:50%}
+
+/* ============================================================
+   COLOR ACCENTS — rotating, cohesive palette to brighten the
+   page. Soft tinted icon tiles + matching hover accents.
+   ============================================================ */
+/* practice-area icon tiles (6 cards) + matching hover rails */
+.pa-grid>li:nth-child(1) .pa-ico{background:#e4edfc;color:#1560bd}
+.pa-grid>li:nth-child(1)::after{background:#1560bd}
+.pa-grid>li:nth-child(2) .pa-ico{background:#d7eef0;color:#0e7490}
+.pa-grid>li:nth-child(2)::after{background:#0e7490}
+.pa-grid>li:nth-child(3) .pa-ico{background:#f6ead0;color:#a9750f}
+.pa-grid>li:nth-child(3)::after{background:#a9750f}
+.pa-grid>li:nth-child(4) .pa-ico{background:#f9e3da;color:#be370a}
+.pa-grid>li:nth-child(4)::after{background:#be370a}
+.pa-grid>li:nth-child(5) .pa-ico{background:#e1efd9;color:#3d7a2f}
+.pa-grid>li:nth-child(5)::after{background:#3d7a2f}
+.pa-grid>li:nth-child(6) .pa-ico{background:#e7e6fb;color:#4b56c0}
+.pa-grid>li:nth-child(6)::after{background:#4b56c0}
+
+/* pillar icon tiles (3) + matching index numerals */
+.pillars>li:nth-child(1) .p-ico{background:#e4edfc;color:#1560bd}
+.pillars>li:nth-child(2) .p-ico{background:#f6ead0;color:#a9750f}
+.pillars>li:nth-child(2) .idx{color:#a9750f}
+.pillars>li:nth-child(3) .p-ico{background:#f9e3da;color:#be370a}
+.pillars>li:nth-child(3) .idx{color:#be370a}
+
+/* hero "at a glance" icon tiles (4) */
+.plate li:nth-child(1) .ico{background:#e4edfc;color:#1560bd}
+.plate li:nth-child(2) .ico{background:#f6ead0;color:#a9750f}
+.plate li:nth-child(3) .ico{background:#d7eef0;color:#0e7490}
+.plate li:nth-child(4) .ico{background:#f9e3da;color:#be370a}
+
+/* ============================================================
+   REPRESENTATIVE EXPERIENCE — the "docket" (white section)
+   ============================================================ */
+.dossier-head{display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:end}
+.docket{margin-top:3rem;border-top:1px solid var(--line-2);list-style:none}
+.docket-item{
+  display:grid;grid-template-columns:auto 150px 1fr;gap:1.4rem;align-items:baseline;
+  padding:1.4rem 0;border-bottom:1px solid var(--line);
+}
+.docket-item .num{font-family:var(--serif);font-size:.95rem;color:var(--blue-ink);letter-spacing:.05em;padding-right:.6rem;border-right:1px solid var(--line-2)}
+.docket-item .cat{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-ink)}
+.docket-item .desc{font-size:1rem;color:var(--ink);line-height:1.55}
+.docket-note{margin-top:1.8rem;font-size:.84rem;color:var(--muted);font-style:italic;max-width:80ch;line-height:1.6}
+
+/* Capability matrix (experience by industry × workstream) */
+.xp-matrix{margin-top:3rem;display:grid;gap:1.4rem}
+.xp-row{background:var(--white);border:1px solid var(--card-line);border-radius:10px;padding:1.7rem 1.75rem 1.9rem;position:relative;overflow:hidden;transition:border-color .3s ease,box-shadow .3s ease,transform .3s ease}
+.xp-row::before{content:"";position:absolute;left:0;top:0;height:100%;width:3px;background:var(--red);transform:scaleY(0);transform-origin:top;transition:transform .35s ease}
+.xp-row:hover{border-color:var(--line-2);box-shadow:var(--shadow);transform:translateY(-3px)}
+.xp-row:hover::before{transform:scaleY(1)}
+.xp-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem .85rem;padding-bottom:1.15rem;margin-bottom:1.35rem;border-bottom:1px solid var(--line)}
+.xp-head h3{font-family:var(--serif);font-weight:600;font-size:1.34rem;color:var(--navy);margin:0;line-height:1.15}
+.xp-tag{font-size:.71rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-ink)}
+.xp-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:1.7rem}
+.xp-col{min-width:0}
+.xp-cat{display:block;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:.8rem;line-height:1.4;padding-bottom:.55rem;border-bottom:1px solid var(--line)}
+.xp-col ul{list-style:none;display:grid;gap:.6rem}
+.xp-col li{font-size:.85rem;color:var(--body);line-height:1.5;padding-left:1.05rem;position:relative}
+.xp-col li::before{content:"";position:absolute;left:0;top:.5em;width:6px;height:6px;background:var(--blue);border-radius:50%}
+/* per-industry row accents: Energy=blue, Technology=teal, Construction=amber, Civil=red */
+.xp-matrix>.xp-row:nth-child(1) .xp-tag{color:#1560bd}
+.xp-matrix>.xp-row:nth-child(1) .xp-col li::before{background:#1560bd}
+.xp-matrix>.xp-row:nth-child(1)::before{background:#1560bd}
+.xp-matrix>.xp-row:nth-child(2) .xp-tag{color:#0e7490}
+.xp-matrix>.xp-row:nth-child(2) .xp-col li::before{background:#0e7490}
+.xp-matrix>.xp-row:nth-child(2)::before{background:#0e7490}
+.xp-matrix>.xp-row:nth-child(3) .xp-tag{color:#a9750f}
+.xp-matrix>.xp-row:nth-child(3) .xp-col li::before{background:#a9750f}
+.xp-matrix>.xp-row:nth-child(3)::before{background:#a9750f}
+.xp-matrix>.xp-row:nth-child(4) .xp-tag{color:#be370a}
+.xp-matrix>.xp-row:nth-child(4) .xp-col li::before{background:#be370a}
+.xp-matrix>.xp-row:nth-child(4)::before{background:#be370a}
+@media (max-width:980px){
+  .xp-cols{grid-template-columns:repeat(2,1fr);gap:1.4rem 1.7rem}
+}
+@media (max-width:560px){
+  .xp-cols{grid-template-columns:1fr;gap:0}
+  .xp-col{padding-bottom:1.15rem;margin-bottom:1.15rem;border-bottom:1px dashed var(--line)}
+  .xp-col:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none}
+}
+
+/* ============================================================
+   INDUSTRIES + AI-ERA BUILD-OUT (deeper blue band)
+   ============================================================ */
+.conv{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.conv h2{font-size:clamp(1.9rem,3.2vw,2.85rem);color:var(--navy);margin:.9rem 0 0}
+.conv p{color:var(--body);margin-top:1.1rem;font-size:1rem;line-height:1.75}
+.cap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.85rem;margin-top:1.7rem;list-style:none}
+.cap-chip{
+  display:flex;align-items:center;gap:.75rem;
+  border:1px solid var(--card-line);background:var(--white);border-radius:8px;
+  padding:.85rem .95rem;position:relative;overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.cap-chip::before{content:"";position:absolute;left:0;top:0;height:100%;width:3px;background:var(--blue-mid);transform:scaleY(0);transform-origin:top;transition:transform .3s ease}
+.cap-chip:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-color:var(--line-2)}
+.cap-chip:hover::before{transform:scaleY(1)}
+.cap-chip .cc-ico{flex:0 0 auto;width:34px;height:34px;padding:8px;border-radius:9px;background:var(--blue-soft);color:var(--blue-mid);box-sizing:border-box}
+.cap-chip span{font-size:.85rem;font-weight:600;color:var(--body);line-height:1.35}
+.cap-chip.hot{background:var(--blue-soft);border-color:rgba(21,101,192,.35)}
+.cap-chip.hot .cc-ico{background:#fff;color:var(--blue-ink)}
+.cap-chip.hot span{color:var(--blue-ink)}
+@media (max-width:560px){.cap-grid{grid-template-columns:1fr}}
+
+.tech-panel{display:grid;gap:1.1rem}
+.tech-panel .panel-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--blue-ink);font-weight:700;display:flex;align-items:center;gap:.6rem}
+.tech-panel .panel-label::after{content:"";flex:1;height:1px;background:var(--line-2)}
+.tech-card{
+  display:grid;grid-template-columns:52px 1fr;gap:1.1rem;align-items:start;
+  border:1px solid var(--card-line);background:var(--white);border-radius:10px;
+  padding:1.4rem 1.5rem;position:relative;overflow:hidden;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.tech-card::before{content:"";position:absolute;left:0;top:0;height:100%;width:3px;background:var(--red);transform:scaleY(0);transform-origin:top;transition:transform .35s ease}
+.tech-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line-2)}
+.tech-card:hover::before{transform:scaleY(1)}
+.tech-card .tc-ico{width:52px;height:52px;padding:13px;border-radius:14px;background:var(--blue-soft);color:var(--blue-mid);box-sizing:border-box;transition:transform .3s ease}
+.tech-card:hover .tc-ico{transform:scale(1.06)}
+.tech-card h3{font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--navy);margin-bottom:.4rem}
+.tech-card p{font-size:.87rem;color:var(--muted);line-height:1.65}
+.tech-panel>.tech-card:nth-child(2) .tc-ico{background:#d7eef0;color:#0e7490}
+.tech-panel>.tech-card:nth-child(2)::before{background:#0e7490}
+.tech-panel>.tech-card:nth-child(3) .tc-ico{background:#f6ead0;color:#a9750f}
+.tech-panel>.tech-card:nth-child(3)::before{background:#a9750f}
+@media (max-width:480px){.tech-card{grid-template-columns:44px 1fr;padding:1.15rem 1.2rem}}
+
+/* ============================================================
+   ATTORNEY PROFILE (white section)
+   ============================================================ */
+.attorney{display:grid;grid-template-columns:.85fr 1.25fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.att-card{border:1px solid var(--card-line);border-radius:10px;background:var(--card);padding:2.2rem;text-align:center}
+.att-portrait{width:118px;height:118px;margin:0 auto;border-radius:50%;display:grid;place-items:center;
+  border:1.5px solid var(--blue-mid);color:var(--blue-ink);font-family:var(--serif);font-size:2.4rem;font-weight:600;
+  background:radial-gradient(120% 120% at 30% 20%, rgba(21,101,192,.18), transparent 64%)}
+.att-card .att-name{font-family:var(--serif);font-weight:600;font-size:1.55rem;color:var(--navy);margin-top:1.2rem}
+.att-card .att-role{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--blue-ink);margin-top:.4rem;font-weight:700}
+.att-card .att-lic{font-size:.85rem;color:var(--muted);margin-top:1rem;line-height:1.6;border-top:1px solid var(--line-2);padding-top:1rem}
+.att-body h2{font-size:clamp(1.7rem,2.8vw,2.5rem);color:var(--navy)}
+.att-body .att-p{color:var(--body);font-size:1rem;line-height:1.8;margin-top:1.2rem}
+
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2rem}
+.cred{border:1px solid var(--card-line);border-radius:8px;padding:1.4rem;background:var(--card)}
+.cred h3{display:flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-ink);font-weight:700;margin-bottom:.9rem}
+.cred h3 .ico{width:16px;height:16px}
+.cred ul{list-style:none;display:grid;gap:.6rem}
+.cred li{font-size:.88rem;color:var(--body);line-height:1.55;padding-left:1.05rem;position:relative}
+.cred li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;background:var(--blue);border-radius:50%}
+.cred li b{color:var(--navy);font-weight:700}
+
+/* ============================================================
+   SPEAKING & PUBLICATIONS (blue band)
+   ============================================================ */
+.insights{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,4vw,3.2rem);margin-top:3rem}
+.ins-col h3{font-family:var(--serif);font-weight:600;font-size:1.32rem;color:var(--navy);padding-bottom:.9rem;border-bottom:1px solid var(--line-2);display:flex;align-items:center;gap:.7rem}
+.ins-col h3 .ico{width:20px;height:20px;color:var(--blue-mid)}
+.ins-list{list-style:none;margin-top:1.1rem;display:grid;gap:1rem}
+.ins-list li{display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:baseline;padding-bottom:.9rem;border-bottom:1px dashed var(--line-2)}
+.ins-list li .ti{font-size:.94rem;color:var(--ink);line-height:1.45}
+.ins-list li .ti em{color:var(--muted);font-style:italic}
+.ins-list li .yr{font-family:var(--serif);font-size:.9rem;color:var(--blue-ink);white-space:nowrap;font-weight:600}
+
+/* ============================================================
+   CONTACT (white section)
+   ============================================================ */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4rem)}
+.contact-info h2{font-size:clamp(1.9rem,3.2vw,2.85rem);color:var(--navy);margin:.9rem 0 0}
+.contact-info p.ci-lead{color:var(--muted);margin-top:1.1rem;font-size:1rem;line-height:1.75;max-width:46ch}
+.ci-list{margin-top:2rem;display:grid;gap:1.1rem}
+.ci-row{display:grid;grid-template-columns:44px 1fr;gap:1rem;align-items:center}
+.ci-row .ci-ic{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--blue-mid);background:var(--white)}
+.ci-row .ci-ic .ico{width:19px;height:19px}
+.ci-row .ci-lbl{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:700}
+.ci-row a,.ci-row span.v{color:var(--navy);font-size:1rem;display:inline-block;transition:color .2s;font-weight:500}
+.ci-row a{padding:.1rem 0}
+.ci-row a:hover{color:var(--blue-ink);text-decoration:underline}
+
+.form{border:1px solid var(--card-line);background:var(--card);border-radius:10px;padding:clamp(1.6rem,3vw,2.4rem)}
+.form fieldset{border:0;padding:0;margin:0}
+.form legend{font-family:var(--serif);font-weight:600;font-size:1.15rem;color:var(--navy);padding:0;margin-bottom:.35rem}
+.form-note{font-size:.8rem;color:var(--muted);margin-bottom:1.2rem}
+.form-note .req{color:var(--red);font-weight:700}
+.form-error{display:none;font-size:.86rem;color:var(--danger);font-weight:600;background:#fdeceb;border:1px solid #f0c4bf;border-left:4px solid var(--danger);border-radius:4px;padding:.7rem .9rem;margin-bottom:1.1rem;line-height:1.5}
+.form-error.show{display:block}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:.5rem}
+.field label .req{color:var(--red)}
+.field input,.field select,.field textarea{
+  width:100%;background:var(--white);border:1px solid var(--line-2);border-radius:4px;
+  padding:.8rem .9rem;color:var(--ink);font-family:var(--sans);font-size:.95rem;line-height:1.5;
+  transition:border-color .2s, box-shadow .2s;min-height:44px;
+}
+.field textarea{min-height:118px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#718092}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue-mid);box-shadow:0 0 0 3px rgba(21,101,192,.25)}
+.field input[aria-invalid="true"],.field textarea[aria-invalid="true"]{border-color:var(--danger);box-shadow:0 0 0 3px rgba(179,39,27,.18)}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%231560bd' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center;padding-right:2.4rem}
+.form .btn-gold{width:100%;justify-content:center;padding:1rem;font-size:.95rem;margin-top:.4rem}
+.form .fineprint{font-size:.8rem;color:var(--muted);margin-top:1rem;line-height:1.6}
+/* honeypot (hidden from people) + human-verification field */
+.hp-field{position:absolute!important;left:-9999px!important;top:0;width:1px;height:1px;overflow:hidden}
+.captcha-field{max-width:22rem}
+.captcha-field #captchaQ{color:var(--navy);font-weight:700;text-transform:none;letter-spacing:0}
+.captcha-help{display:block;margin-top:.45rem;font-size:.78rem;color:var(--faint);line-height:1.5}
+
+/* ============================================================
+   FOOTER (cream band, dark text)
+   ============================================================ */
+.footer{background:var(--cream);border-top:1px solid #dcceb3;padding:3.4rem 0 2.4rem}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:2.2rem;border-bottom:1px solid #dcceb3}
+.footer-brand .brand{margin-bottom:1rem;padding-left:0}
+.footer-brand p{color:var(--muted);font-size:.88rem;line-height:1.65;max-width:40ch}
+.footer-col h2{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-ink);font-weight:700;margin-bottom:1rem}
+.footer-col a,.footer-col p{display:block;color:var(--muted);font-size:.88rem;margin-bottom:.6rem;transition:color .2s}
+.footer-col a{padding:.1rem 0}
+.footer-col a:hover{color:var(--blue-ink);text-decoration:underline}
+.footer-legal{padding-top:1.8rem;display:grid;gap:1rem}
+.footer-legal .disc{font-size:.84rem;color:var(--body);line-height:1.7;max-width:100ch}
+.footer-legal .disc strong{color:var(--navy)}
+.footer-legal .copy{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.8rem;color:var(--muted)}
+
+/* ============================================================
+   MOTION (progressive: hidden only when JS is on)
+   ============================================================ */
+html.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+html.js .reveal.is-visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+/* ============================================================
+   LEGAL AI ENGINE — interactive terminal-style panel (dark)
+   Light-on-dark, AA-verified; lives inside a light section.
+   ============================================================ */
+.ai-window{
+  --ai-accent:#79b2ec; --ai-desc:#c3d5ec; --ai-mono:#93b2d6;
+  --ai-mline:rgba(130,175,235,.14);
+  margin-top:3.2rem;border-radius:14px;overflow:hidden;
+  border:1px solid rgba(130,175,235,.18);
+  background:
+    radial-gradient(120% 80% at 85% -12%, rgba(74,144,217,.16), transparent 60%),
+    linear-gradient(165deg,#0a3160 0%, #06254c 100%);
+  box-shadow:0 44px 84px -44px rgba(0,18,52,.7);
+  font-family:var(--sans);
+}
+.ai-mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace}
+/* title bar */
+.ai-bar{display:flex;align-items:center;gap:.9rem;padding:.75rem 1.05rem;background:rgba(255,255,255,.03);border-bottom:1px solid var(--ai-mline)}
+.ai-dots{display:inline-flex;gap:.5rem}
+.ai-dots i{width:12px;height:12px;border-radius:50%;display:block}
+.ai-dots .d-r{background:#ff5f57}.ai-dots .d-y{background:#febc2e}.ai-dots .d-g{background:#28c840}
+.ai-title{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.8rem;color:var(--ai-mono);letter-spacing:.02em}
+.ai-live{margin-left:auto;display:inline-flex;align-items:center;gap:.45rem;font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.74rem;color:var(--ai-mono);letter-spacing:.06em}
+.ai-live-dot{width:8px;height:8px;border-radius:50%;background:#4fd07a;animation:aiPulse 2.4s ease-out infinite}
+@keyframes aiPulse{0%{box-shadow:0 0 0 0 rgba(79,208,122,.5)}70%{box-shadow:0 0 0 7px rgba(79,208,122,0)}100%{box-shadow:0 0 0 0 rgba(79,208,122,0)}}
+/* body */
+.ai-body{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1.36fr);height:clamp(400px,54vh,540px)}
+.ai-modules{overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.85rem;border-right:1px solid rgba(130,175,235,.12)}
+.ai-mod{
+  text-align:left;cursor:pointer;color:#fff;font-family:inherit;
+  background:rgba(255,255,255,.045);border:1px solid rgba(140,180,224,.16);border-radius:10px;
+  padding:1.05rem 1.15rem 1.05rem 1.25rem;position:relative;overflow:hidden;
+  display:grid;grid-template-columns:32px 1fr;gap:.34rem .95rem;align-items:start;
+  transition:background .25s,border-color .25s,transform .2s;
+}
+.ai-mod::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ai-accent);transform:scaleY(0);transform-origin:top;transition:transform .3s}
+.ai-mod:hover{background:rgba(121,178,236,.10);border-color:rgba(121,178,236,.45);transform:translateY(-1px)}
+.ai-mod[aria-pressed="true"]{background:rgba(121,178,236,.16);border-color:rgba(121,178,236,.7)}
+.ai-mod[aria-pressed="true"]::before{transform:scaleY(1)}
+.ai-mod .ai-ico{grid-row:1 / span 2;width:30px;height:30px;color:var(--ai-accent);margin-top:.1rem}
+.ai-mod .ai-mod-t{font-weight:700;font-size:1.02rem;line-height:1.25;color:#fff}
+.ai-mod .ai-mod-d{font-size:.86rem;line-height:1.5;color:var(--ai-desc)}
+/* output */
+.ai-output{overflow-y:auto;padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:1.05rem}
+.ai-console{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.82rem;line-height:1.85;color:var(--ai-mono);min-height:1.85em}
+.ai-console .ln{white-space:pre-wrap;opacity:0;transition:opacity .18s ease}
+.ai-console .ln.show{opacity:1}
+.ai-console .ok{color:#86e39c}
+.ai-viz{display:flex;flex-direction:column;gap:.65rem}
+.ai-vh{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ai-mono);font-weight:700;font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace}
+/* damages */
+.ai-row{display:grid;grid-template-columns:1fr auto;gap:.5rem;align-items:center;padding:.35rem 0;border-bottom:1px solid rgba(130,175,235,.1)}
+.ai-row .rl{font-size:.9rem;color:var(--ai-desc)}
+.ai-row .rv{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.98rem;color:#a9c4e6;font-variant-numeric:tabular-nums}
+.ai-row.total{border-bottom:0;margin-top:.3rem;padding-top:.65rem;border-top:1px solid rgba(130,175,235,.3)}
+.ai-row.total .rl{color:#fff;font-weight:700}
+.ai-row.total .rv{color:#fff;font-size:1.35rem;font-weight:700}
+.ai-bar-track{height:8px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:.15rem}
+.ai-bar-fill{height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,#6ea8e8,#9cc4ee);transition:width 1.1s cubic-bezier(.16,1,.3,1)}
+/* heatmap */
+.ai-heat{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+.ai-cell{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border:1px solid rgba(130,175,235,.14);border-radius:8px;padding:.6rem .7rem;background:rgba(255,255,255,.03);opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.ai-cell.show{opacity:1;transform:none}
+.ai-cell .cn{font-size:.84rem;color:var(--ai-desc);line-height:1.25}
+.ai-chip{display:inline-flex;align-items:center;gap:.34rem;font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:.2rem .5rem;border-radius:5px;white-space:nowrap}
+.ai-chip svg{width:12px;height:12px}
+.ai-chip.high{color:#ff8f79;background:rgba(193,56,10,.22)}
+.ai-chip.med{color:#ffcf6b;background:rgba(200,149,30,.18)}
+.ai-chip.low{color:#86e39c;background:rgba(35,150,70,.2)}
+/* timeline */
+.ai-tl{position:relative;padding:.4rem 0 .2rem}
+.ai-tl-track{position:absolute;left:9px;top:1.1rem;bottom:.7rem;width:2px;background:rgba(130,175,235,.25)}
+.ai-tl-ev{position:relative;display:grid;grid-template-columns:22px auto 1fr;gap:.15rem .8rem;align-items:baseline;padding:.4rem 0;opacity:0;transform:translateX(-6px);transition:opacity .3s,transform .3s}
+.ai-tl-ev.show{opacity:1;transform:none}
+.ai-tl-ev .dot{width:11px;height:11px;border-radius:50%;background:var(--ai-accent);margin-left:4px;box-shadow:0 0 0 3px rgba(121,178,236,.2)}
+.ai-tl-ev .d{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.78rem;color:var(--ai-mono);white-space:nowrap}
+.ai-tl-ev .t{font-size:.9rem;color:var(--ai-desc)}
+/* review */
+.ai-scan{margin:.1rem 0 .3rem}
+.ai-scan .sl{display:flex;justify-content:space-between;gap:1rem;font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.8rem;color:var(--ai-mono);margin-bottom:.35rem}
+.ai-flags{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+.ai-flag{border:1px solid rgba(130,175,235,.14);border-radius:8px;padding:.7rem .8rem;background:rgba(255,255,255,.03)}
+.ai-flag .fn{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:1.5rem;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
+.ai-flag .fl{font-size:.76rem;color:var(--ai-desc);margin-top:.12rem}
+/* authority */
+.ai-auth{display:flex;flex-direction:column;gap:.7rem}
+.ai-auth-row .al{display:flex;justify-content:space-between;gap:.8rem;font-size:.86rem;color:var(--ai-desc);margin-bottom:.3rem}
+.ai-auth-row .ap{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;color:#a9c4e6;white-space:nowrap}
+/* foot */
+.ai-foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 1.05rem;background:rgba(255,255,255,.03);border-top:1px solid var(--ai-mline);font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;font-size:.72rem;color:var(--ai-mono);letter-spacing:.03em}
+.ai-foot-l{display:inline-flex;align-items:center;gap:.5rem}
+.ai-cursor{width:8px;height:15px;background:var(--ai-accent);display:inline-block;animation:aiBlink 1.1s steps(1) infinite}
+@keyframes aiBlink{50%{opacity:0}}
+.ai-foot-r{opacity:.85;text-align:right}
+.ai-note{max-width:80ch;margin:1.4rem auto 0;text-align:center;font-size:.82rem;color:var(--muted);line-height:1.6}
+/* scoped light focus ring on the dark panel */
+.ai-window :focus-visible{outline:3px solid #cfe3ff;outline-offset:2px;border-radius:6px}
+/* visually-hidden live region */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:820px){
+  .ai-body{grid-template-columns:1fr;height:auto}
+  .ai-modules{border-right:0;border-bottom:1px solid rgba(130,175,235,.12)}
+  .ai-output{min-height:340px}
+  .ai-heat,.ai-flags{grid-template-columns:1fr}
+  .ai-foot-r{display:none}
+}
+
+/* ---------- focus: visible, high-contrast, on every control ---------- */
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:2px}
+/* dual-ring on solid buttons so the indicator contrasts on any background */
+.btn:focus-visible{outline:3px solid var(--focus);outline-offset:3px;box-shadow:0 0 0 2px #fff}
+
+@media (prefers-reduced-motion: reduce){
+  html.smooth{scroll-behavior:auto}
+  .reveal{opacity:1!important;transform:none!important;transition:none!important}
+  *{transition:none!important;animation:none!important}
+}
+
+/* ---------- Windows High Contrast / forced-colors ---------- */
+@media (forced-colors: active){
+  .btn{border:1px solid CanvasText}
+  .plate,.pillar,.pa-card,.cred,.att-card,.panel,.form,.trust,.footer,.field input,.field select,.field textarea{border-color:CanvasText}
+  .pa-card::after,.eyebrow::before{background:CanvasText}
+  .ai-window,.ai-bar,.ai-foot,.ai-mod,.ai-output,.ai-cell,.ai-flag,.ai-chip{border:1px solid CanvasText;background:Canvas;color:CanvasText}
+  .ai-mod .ai-mod-t,.ai-mod .ai-mod-d,.ai-console,.ai-row .rl,.ai-row .rv,.ai-cell .cn,.ai-chip,.ai-tl-ev .t,.ai-flag .fn,.ai-flag .fl,.ai-auth-row .al{color:CanvasText}
+  .ai-bar-fill{background:CanvasText}
+  :focus-visible{outline-color:Highlight}
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:2.6rem}
+  .plate{max-width:520px}
+  .pillars,.pa-grid{grid-template-columns:1fr 1fr}
+  .conv,.attorney,.contact-grid{grid-template-columns:1fr;gap:2.4rem}
+  .insights{grid-template-columns:1fr;gap:2.4rem}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav{display:none}
+  .menu-toggle{display:inline-flex}
+  .trust-grid{grid-template-columns:1fr 1fr;gap:1.8rem 1rem}
+  .trust-item:nth-child(3)::before,.trust-item + .trust-item::before{display:none}
+  .pillars,.pa-grid,.creds{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .docket-item{grid-template-columns:auto 1fr;gap:1rem .9rem}
+  .docket-item .cat{grid-column:2}
+  .docket-item .desc{grid-column:2}
+  .docket-item .num{grid-row:1 / span 2}
+  .dossier-head{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+  .footer-legal .copy{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="Kimbel Law Offices — home">
+      <span class="monogram" aria-hidden="true">K</span>
+      <span class="brand-name">
+        <span class="n">KIMBEL</span>
+        <span class="t">Law Offices</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="link" href="#difference">The Firm</a>
+      <a class="link" href="#practice">Practice Areas</a>
+      <a class="link" href="#experience">Experience</a>
+      <a class="link" href="#approach">Approach</a>
+      <a class="link" href="#analytics">AI Engine</a>
+      <a class="link" href="#attorney">Attorney</a>
+      <a class="btn btn-gold" href="#contact">Request consultation
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<nav class="drawer" id="drawer" aria-label="Mobile">
+  <a href="#difference">The Firm</a>
+  <a href="#practice">Practice Areas</a>
+  <a href="#experience">Experience</a>
+  <a href="#approach">Approach</a>
+  <a href="#analytics">AI Engine</a>
+  <a href="#attorney">Attorney</a>
+  <a href="#insights">Speaking &amp; Writing</a>
+  <a href="#contact">Request a Consultation</a>
+</nav>
+
+<span id="top"></span>
+
+<main id="main" tabindex="-1">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="reveal">
+        <span class="hero-badge">Energy · Construction · Technology · Business · AI</span>
+        <h1 id="hero-h" class="display">Complex disputes and high-stakes deals, handled directly by <em>the owner and founder</em> — and the AI agents.</h1>
+        <p class="sub">Kimbel Law Offices represents companies, executives, and individuals in their most consequential business, construction, energy, and technology matters — and in the private disputes that demand precision and discretion. More than 25 years of trial-tested judgment, focused on your objectives with the speed and precision of AI.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-gold">Request a confidential consultation
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#practice" class="btn btn-ghost">Explore practice areas</a>
+        </div>
+      </div>
+
+      <aside class="plate reveal d2" aria-label="At a glance">
+        <div class="plate-ey">At a glance</div>
+        <ul>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+            <span><strong>25+ years of practice</strong><span class="s">Litigation, trial, ADR, transactional &amp; project counsel</span></span>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6"/></svg>
+            <span><strong>Admitted in PA, TX &amp; WV</strong><span class="s">And several federal courts</span></span>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M3 20h18"/></svg>
+            <span><strong>$51B+ in projects handled</strong><span class="s">Across energy, construction &amp; technology matters</span></span>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
+            <span><strong>Direct owner access</strong><span class="s">Your matter is handled by the firm’s owner and founder — not passed down</span></span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== THE FIRM / DIFFERENCE ===================== -->
+<section class="section section--white" id="difference" aria-labelledby="difference-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Kimbel difference</span>
+      <h2 id="difference-h" class="display">A firm engineered for precision and efficiency.</h2>
+      <p class="lead">We handle some of the most complex, valuable, and company-changing matters in the world — yet provide responsive, integrated guidance no matter the size of your company or issue.</p>
+    </div>
+
+    <ul class="pillars">
+      <li class="pillar reveal">
+        <div class="idx">01</div>
+        <svg class="p-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-3.6 3.6-6.5 8-6.5s8 2.9 8 6.5"/></svg>
+        <h3>The owner, directly</h3>
+        <p>You work with a seasoned trial and deal lawyer from the first call to resolution — not a rotating cast of associates and staff. Big-firm pedigree without the layers, the handoffs, or the redundant tasks and overhead.</p>
+      </li>
+
+      <li class="pillar reveal d1">
+        <div class="idx">02</div>
+        <svg class="p-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M3 8l9-5 9 5M6 12h12M5 21h14"/></svg>
+        <h3>A multi-disciplinary approach</h3>
+        <p>Law, business, engineering, AI, and technology fluency in a single firm. Whether the engagement is transactional, litigation, development, or consulting, the goal is a practical, efficient solution that advances your objectives.</p>
+      </li>
+
+      <li class="pillar reveal d2">
+        <div class="idx">03</div>
+        <svg class="p-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>
+        <h3>Discretion and responsiveness</h3>
+        <p>For companies and private clients alike, sensitive matters demand judgment, confidentiality, and fast, integrated guidance. We engage early, communicate directly, and protect what matters most — your position and your privacy.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PRACTICE AREAS ===================== -->
+<section class="section section--sand" id="practice" aria-labelledby="practice-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Practice areas</span>
+      <h2 id="practice-h" class="display">Counsel across the full lifecycle of a dispute or a deal.</h2>
+      <p class="lead">From pre-bid alignment and contracting to memoranda of understanding and entity organization to arbitration, trial, and close-out — we offer a breadth of services and integrated representation for all your legal and business needs.</p>
+    </div>
+
+    <ul class="pa-grid">
+      <li class="pa-card reveal">
+        <svg class="pa-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10M19 21V10M4 10h16L12 4z"/><path d="M9 21v-6h6v6"/></svg>
+        <h3>Business &amp; construction litigation</h3>
+        <p>Trial, arbitration, and mediation of civil, commercial, and construction disputes of all types.</p>
+      </li>
+
+      <li class="pa-card reveal d1">
+        <svg class="pa-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M8 11h8M8 15h5"/></svg>
+        <h3>Contracting, procurement &amp; counseling</h3>
+        <p>Drafting, negotiation, and risk allocation for contracts of every type, MSAs and O&amp;M agreements, joint ventures, and multi-year CAPEX portfolios.</p>
+      </li>
+
+      <li class="pa-card reveal d2">
+        <svg class="pa-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Energy — traditional, renewable &amp; nuclear</h3>
+        <p>Transactional and litigation counsel across the energy value chain — nuclear, utility-scale solar, wind, BESS, pipelines and midstream, downstream, and credit capture.</p>
+      </li>
+
+      <li class="pa-card reveal">
+        <svg class="pa-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18"/><path d="M2 22h20M9 6h.01M15 6h.01M9 10h.01M15 10h.01M9 14h.01M15 14h.01"/></svg>
+        <h3>Federal government contracting</h3>
+        <p>FAR/DFARS compliance, bid protests, and requests for equitable adjustment — with claims and appeals before the ASBCA and the U.S. Court of Federal Claims.</p>
+      </li>
+
+      <li class="pa-card reveal d1">
+        <svg class="pa-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+        <h3>Technology, IT &amp; AI</h3>
+        <p>Procurement, contracting, and disputes for the systems and infrastructure of the modern economy — IT and AI systems, fiber and toll systems, crypto-mines, and data-center builds.</p>
+      </li>
+
+      <li class="pa-card reveal d2">
+        <svg class="pa-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 21V9l8-6 8 6v12z"/><path d="M9 21v-6h6v6"/><path d="M14.5 9.5l3 3M17.5 9.5l-3 3"/></svg>
+        <h3>Real estate &amp; private disputes</h3>
+        <p>Title, leasing, and development; lien placement and bonding; land-secured lending; and related disputes.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== REPRESENTATIVE EXPERIENCE (docket) ===================== -->
+<section class="section section--white" id="experience" aria-labelledby="experience-h">
+  <div class="wrap">
+    <div class="dossier-head reveal">
+      <div class="section-head">
+        <span class="eyebrow">Representative experience</span>
+        <h2 id="experience-h" class="display">A record built on some of the most complex matters in the industry.</h2>
+      </div>
+      <p class="lead" style="max-width:34ch">Selected, illustrative matters spanning energy, construction, technology, and complex commercial disputes.</p>
+    </div>
+
+    <div class="xp-matrix">
+      <article class="xp-row reveal">
+        <header class="xp-head">
+          <h3>Energy</h3>
+          <span class="xp-tag">O&amp;G · Renewable · Nuclear · Petrochemical</span>
+        </header>
+        <div class="xp-cols">
+          <div class="xp-col">
+            <span class="xp-cat">Contract drafting &amp; negotiation</span>
+            <ul>
+              <li>FEED, EPC &amp; EPCM agreements</li>
+              <li>Allocation &amp; takeoff agreements</li>
+              <li>Transmission &amp; land agreements</li>
+              <li>RFP, bid packages &amp; bid evaluations</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Execution, operations &amp; management</span>
+            <ul>
+              <li>Project documentation, change orders &amp; close-outs</li>
+              <li>Asset monitoring, protection, claims &amp; warranties</li>
+              <li>Claims defense, documentation &amp; preparation</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Regulatory compliance &amp; risk</span>
+            <ul>
+              <li>Federal, state, &amp; local agency inquiries &amp; investigations</li>
+              <li>NQA-1 compliance &amp; national-lab O&amp;M</li>
+              <li>Energy-storage integration &amp; wholesale markets</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Litigation &amp; dispute resolution</span>
+            <ul>
+              <li>Nuclear — reactor, fuel-conversion &amp; power facilities</li>
+              <li>O&amp;G &amp; Petrochemical — all types &amp; infrastructure</li>
+              <li>Renewables — all types &amp; infrastructure</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="xp-row reveal d1">
+        <header class="xp-head">
+          <h3>Technology</h3>
+          <span class="xp-tag">IT · AI · Digital infrastructure</span>
+        </header>
+        <div class="xp-cols">
+          <div class="xp-col">
+            <span class="xp-cat">Contract drafting &amp; negotiation</span>
+            <ul>
+              <li>Federal, municipal &amp; state IT &amp; IST systems</li>
+              <li>Automated toll-road systems</li>
+              <li>Industrial and specialized recycling plants</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Execution, operations &amp; management</span>
+            <ul>
+              <li>Execution &amp; risk management for BESS</li>
+              <li>Tax &amp; compliance systems for credits</li>
+              <li>IP protections</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Regulatory compliance &amp; risk</span>
+            <ul>
+              <li>State, local &amp; federal regulatory compliance</li>
+              <li>Cyber-liability &amp; digital-marketplace compliance</li>
+              <li>Data-privacy, AI governance &amp; algorithmic accountability</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Litigation &amp; dispute resolution</span>
+            <ul>
+              <li>Crypto &amp; data facilities</li>
+              <li>Manufacturing &amp; assembly plants</li>
+              <li>Turn-around claims &amp; defense of claims</li>
+              <li>Equipment failures, warranties &amp; related matters</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="xp-row reveal d2">
+        <header class="xp-head">
+          <h3>Construction</h3>
+          <span class="xp-tag">All industries and types</span>
+        </header>
+        <div class="xp-cols">
+          <div class="xp-col">
+            <span class="xp-cat">Contract drafting &amp; negotiation</span>
+            <ul>
+              <li>All project types</li>
+              <li>Bid packages &amp; RFPs</li>
+              <li>Union &amp; non-union negotiations</li>
+              <li>Organizing &amp; licensing</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Execution, operations &amp; management</span>
+            <ul>
+              <li>Training &amp; project administration</li>
+              <li>Contract playbooks &amp; execution strategies</li>
+              <li>Asset protections, lien rights &amp; bond claims</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Regulatory compliance &amp; risk</span>
+            <ul>
+              <li>OSHA &amp; DOL matters</li>
+              <li>DOT matters</li>
+              <li>Compliance policies</li>
+              <li>RFP &amp; bid-compliance procedures</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Litigation &amp; dispute resolution</span>
+            <ul>
+              <li>All fora &amp; all project types</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="xp-row reveal d3">
+        <header class="xp-head">
+          <h3>Civil &amp; public sector</h3>
+          <span class="xp-tag">Federal · State · Municipal</span>
+        </header>
+        <div class="xp-cols">
+          <div class="xp-col">
+            <span class="xp-cat">Contract drafting &amp; negotiation</span>
+            <ul>
+              <li>Bid protests of all types</li>
+              <li>Domestic &amp; international procurement</li>
+              <li>Responses to RFPs</li>
+              <li>Public-private partnerships (P3)</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Execution, operations &amp; management</span>
+            <ul>
+              <li>Completion &amp; turnover for federal-agency renovations</li>
+              <li>Requests for Equitable Adjustment (REAs) &amp; change orders</li>
+              <li>Contract administration, closeout &amp; grant-compliance monitoring</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Regulatory compliance &amp; risk</span>
+            <ul>
+              <li>Public procurement &amp; procurement regulations</li>
+              <li>FOIA requests &amp; defense of FOIA requests</li>
+              <li>Defense of false claims &amp; fraud investigations</li>
+            </ul>
+          </div>
+          <div class="xp-col">
+            <span class="xp-cat">Litigation &amp; dispute resolution</span>
+            <ul>
+              <li>All types of civil matters, estates &amp; land matters</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="docket-note">Matters are described in general, representative terms and may reflect work performed with prior firms. Prior results do not guarantee or predict a similar outcome in any future matter; each case depends on its own facts and circumstances.</p>
+  </div>
+</section>
+
+<!-- ===================== INDUSTRIES + AI-ERA BUILD-OUT ===================== -->
+<section class="section section--cool" id="approach" aria-labelledby="approach-h">
+  <div class="wrap">
+    <div class="conv">
+      <div class="reveal">
+        <span class="eyebrow">Kimbel Law: where energy, construction &amp; technology converge</span>
+        <h2 id="approach-h" class="display">Counsel for the AI economy.</h2>
+        <p>The build-out of artificial intelligence is, at ground level, a construction and energy story: data centers, new generation — including nuclear and small modular reactors — transmission, and the enormous, contract-intensive capital projects that connect them are the key to continued growth of AI services and companies.</p>
+        <p>Kimbel Law Offices sits at that intersection, combining decades of energy and construction procurement, execution, and litigation with experience and fluency in IT, IST, and AI contracting, deployment, rights, and disputes. The firm's relevant experience in this practice area includes:</p>
+        <ul class="cap-grid">
+          <li class="cap-chip hot">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3"/></svg>
+            <span>Data-center &amp; crypto-mine construction and operations</span>
+          </li>
+          <li class="cap-chip hot">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="10" rx="2"/><path d="M7 9V6a5 5 0 0 1 10 0v3M9 14h.01M15 14h.01"/></svg>
+            <span>AI modeling and stacks</span>
+          </li>
+          <li class="cap-chip hot">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3v4M15 3v4M4 8h16l-1.5 12.5a1 1 0 0 1-1 .5H6.5a1 1 0 0 1-1-.5z"/><path d="M9 12h6M9 16h4"/></svg>
+            <span>Tool-calling agents and models</span>
+          </li>
+          <li class="cap-chip hot">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+            <span>Local AI modeling &amp; deployment</span>
+          </li>
+          <li class="cap-chip">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 7h4M10 11h4M10 15h4"/></svg>
+            <span>BESS structuring and deals</span>
+          </li>
+          <li class="cap-chip">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10M19 21V10M4 10h16L12 4z"/><path d="M9 21v-6h6v6"/></svg>
+            <span>Advanced manufacturing</span>
+          </li>
+          <li class="cap-chip">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+            <span>Grid &amp; transmission counsel</span>
+          </li>
+          <li class="cap-chip">
+            <svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2l2.4 5 5.6.8-4 3.9 1 5.5L12 20l-5 2.6 1-5.5-4-3.9 5.6-.8z"/></svg>
+            <span>Startups &amp; solopreneurs</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tech-panel reveal d1">
+        <span class="panel-label">A technology-forward practice</span>
+
+        <div class="tech-card">
+          <svg class="tc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg>
+          <div><h3>Contract &amp; claims analysis at the speed of data</h3><p>Kimbel Law uses a suite of advanced AI tools in daily practice — from drafting, to review and analysis, to public and non-public research. These and similar tools have changed the practice of law for the better and decreased the time needed to properly and fully handle a legal matter.</p></div>
+        </div>
+        <div class="tech-card">
+          <svg class="tc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v12H4z"/><path d="M2 20h20M9 8l2 2 4-4"/></svg>
+          <div><h3>Security-conscious by design</h3><p>All matters are handled using enterprise-grade security AI and related tools, along with our own secure, self-hosted workflows built for privacy and data security.</p></div>
+        </div>
+        <div class="tech-card">
+          <svg class="tc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <div><h3>A subject-matter advantage</h3><p>Because AI, IT, and data infrastructure are also a practice area here, technology is not a novelty — it is a field we counsel clients in and understand from the inside, while also applying these tools to your matters for efficiency.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LEGAL AI ENGINE ===================== -->
+<section class="section section--sand" id="analytics" aria-labelledby="analytics-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">KLO Data Analytics</span>
+      <h2 id="analytics-h" class="display">A legal AI engine, tuned to the Proof.</h2>
+      <p class="lead">Purpose-built analysis modules bring statistical rigor and machine-scale review to construction, energy, and federal-contract disputes — quantifying damages, mapping contract risk, and surfacing what matters in a voluminous record.</p>
+      <p class="lead" style="font-size:.98rem;margin-top:.95rem">Below are SAMPLES ONLY of proprietary modules designed, coded, and used by Kimbel Law in its practice. Not shown are additional tools for contract analysis and risk mapping, risk management across suites of agreements, and other proprietary tools. Choose a module to watch an illustrative run.</p>
+    </div>
+
+    <div class="ai-window reveal d1" id="ai-window" role="group" aria-label="Legal AI Engine — interactive demonstration">
+      <div class="ai-bar">
+        <span class="ai-dots" aria-hidden="true"><i class="d-r"></i><i class="d-y"></i><i class="d-g"></i></span>
+        <span class="ai-title" aria-hidden="true">legal-ai-engine</span>
+        <span class="ai-live"><span class="ai-live-dot" aria-hidden="true"></span> ready</span>
+      </div>
+
+      <div class="ai-body">
+        <div class="ai-modules" role="group" aria-label="Analysis modules">
+          <button type="button" class="ai-mod" data-mod="damages" aria-pressed="true">
+            <svg class="ai-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h4"/></svg>
+            <span class="ai-mod-t">Statistical Damage Computations</span>
+            <span class="ai-mod-d">Applying statistical models directly to complex construction delay, acceleration, and inefficiency claims.</span>
+          </button>
+          <button type="button" class="ai-mod" data-mod="risk" aria-pressed="false">
+            <svg class="ai-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 7-7 8-4-1-7-3.5-7-8V6z"/><path d="M12 9v4M12 16h.01"/></svg>
+            <span class="ai-mod-t">AI-Powered Risk Heatmapping</span>
+            <span class="ai-mod-d">Rapid automated audits of EPC contracts, bid packages, and FAR compliance clauses.</span>
+          </button>
+          <button type="button" class="ai-mod" data-mod="timeline" aria-pressed="false">
+            <svg class="ai-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span class="ai-mod-t">Claims Timeline Reconstruction</span>
+            <span class="ai-mod-d">Assembling delay events, notices, and float impacts into a defensible, CPM-aligned chronology.</span>
+          </button>
+          <button type="button" class="ai-mod" data-mod="review" aria-pressed="false">
+            <svg class="ai-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h7l4 4v9a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M16 3v4h4"/><circle cx="10.5" cy="12.5" r="2.5"/><path d="M12.4 14.4L15 17"/></svg>
+            <span class="ai-mod-t">Document Review at Scale</span>
+            <span class="ai-mod-d">Triaging thousands of project records to flag privilege, obligations, and deadlines in minutes.</span>
+          </button>
+          <button type="button" class="ai-mod" data-mod="authority" aria-pressed="false">
+            <svg class="ai-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10M19 21V10M4 10h16L12 4z"/><path d="M9 21v-6M15 21v-6"/></svg>
+            <span class="ai-mod-t">Precedent &amp; Authority Ranking</span>
+            <span class="ai-mod-d">Surfacing the controlling statutes, board decisions, and clause precedent most relevant to the issue.</span>
+          </button>
+        </div>
+
+        <div class="ai-output" id="ai-output" aria-label="Module output">
+          <div class="ai-console" id="ai-console" aria-hidden="true"></div>
+          <div class="ai-viz" id="ai-viz"></div>
+          <p class="sr-only" aria-live="polite" id="ai-status"></p>
+        </div>
+      </div>
+
+      <div class="ai-foot">
+        <span class="ai-foot-l"><span class="ai-cursor" aria-hidden="true"></span> illustrative demonstration · sample data</span>
+        <span class="ai-foot-r" aria-hidden="true">KLO_DATA_ANALYTICS // LEGAL_AI_ENGINE</span>
+      </div>
+    </div>
+
+    <p class="ai-note">These modules simply illustrate the firm's technology-assisted workflow using sample data; they are not complete workflows, do not analyze visitor-submitted information, and are not legal advice. Please don't send confidential information through this website.</p>
+  </div>
+</section>
+
+<!-- ===================== ATTORNEY PROFILE ===================== -->
+<section class="section section--white" id="attorney" aria-labelledby="attorney-h">
+  <div class="wrap">
+    <div class="attorney">
+      <aside class="att-card reveal" aria-label="Attorney summary">
+        <div class="att-portrait" aria-hidden="true">EK</div>
+        <div class="att-name">Ericson P. Kimbel</div>
+        <div class="att-role">Owner &amp; Founder</div>
+        <div class="att-lic">Licensed in Pennsylvania, Texas &amp; West Virginia<br/>Providing global solutions</div>
+      </aside>
+
+      <div class="att-body reveal d1">
+        <span class="eyebrow">The attorney</span>
+        <h2 id="attorney-h" class="display">Trial-tested judgment. A counselor's temperament.</h2>
+        <p class="att-p">Eric Kimbel is a trial lawyer, counselor, and trusted advisor with more than 25 years of experience drafting agreements, structuring and executing deals, executing projects, and resolving complex construction, energy, government-contracting, and commercial disputes — whether through trial, ADR, mediation, or negotiated settlement.</p>
+        <p class="att-p">After practicing with some of the largest firms in the nation and the world, Eric began using AI services in 2023, quickly discovering the efficiencies such tools could bring to clients while lowering their legal spend. An early adopter of many AI legal services, the firm now relies on several AI agents, services, and workflows, while also running its own proprietary models, tool-calling agents, and stacks locally — providing unique services for law, consulting, and counseling.</p>
+
+        <div class="creds">
+          <div class="cred">
+            <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 3 6 3s6-2 6-3v-5"/></svg> Education</h3>
+            <ul>
+              <li><b>J.D.,</b> University of Pittsburgh School of Law, 1999 — Managing Editor, <em>Journal of Law and Commerce</em></li>
+              <li><b>M.P.I.A.,</b> Graduate School of Public &amp; International Affairs, University of Pittsburgh, 1999</li>
+              <li><b>B.A.,</b> English &amp; Writing, Methodist University, 1992, <em>cum laude</em></li>
+              <li><b>AI &amp; Data Sciences,</b> The Wharton School, University of Pennsylvania, 2023–24</li>
+            </ul>
+          </div>
+
+          <div class="cred">
+            <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6"/></svg> Admissions</h3>
+            <ul>
+              <li>Pennsylvania · Texas · West Virginia</li>
+              <li>U.S. District Courts — W.D. &amp; E.D. Pennsylvania</li>
+              <li>U.S. District Courts — N.D. &amp; S.D. West Virginia</li>
+              <li>Various pro hac vice admissions</li>
+            </ul>
+          </div>
+
+          <div class="cred">
+            <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2l2.4 5 5.6.8-4 3.9 1 5.5L12 20l-5 2.6 1-5.5-4-3.9 5.6-.8z"/></svg> Recognition</h3>
+            <ul>
+              <li>Chambers USA — Construction, 2022</li>
+              <li>The Best Lawyers in America® — Construction Law, 2020–2023</li>
+              <li>Pittsburgh Business Times — Who's Who in Energy, 2016–2017</li>
+              <li>Lexology Client Choice Award, 2016–2018</li>
+            </ul>
+          </div>
+
+          <div class="cred">
+            <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 5a3 3 0 0 1 0 6M18 20c0-2-1-3.5-2.5-4.3"/></svg> Affiliations</h3>
+            <ul>
+              <li>Fellow, Construction Lawyers Society of America</li>
+              <li>Allegheny County Bar Association</li>
+              <li>Master Builders Association of Western PA</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SPEAKING & PUBLICATIONS ===================== -->
+<section class="section section--sand" id="insights" aria-labelledby="insights-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Speaking &amp; writing</span>
+      <h2 id="insights-h" class="display">A recognized voice in construction and energy law.</h2>
+      <p class="lead">Selected seminars, conference presentations, and publications for industry, association, and client audiences.</p>
+    </div>
+
+    <div class="insights">
+      <div class="ins-col reveal">
+        <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l19-8-8 19-2.5-8.5z"/></svg> Selected presentations</h3>
+        <ul class="ins-list">
+          <li><span class="ti">Documentation, Claims &amp; Defense of Claims — <em>Pittsburgh, PA</em></span><span class="yr">2024</span></li>
+          <li><span class="ti">IRA &amp; ITC Maximizations — <em>Houston, TX</em></span><span class="yr">2023</span></li>
+          <li><span class="ti">Documentation &amp; Damages — <em>Allegheny County Bar Association</em></span><span class="yr">2023</span></li>
+          <li><span class="ti">The Language of International Arbitration Clauses — <em>Construction SuperConference, Las Vegas</em></span><span class="yr">2017</span></li>
+          <li><span class="ti">EPC &amp; EPCM Contracting in the Petroleum Industry — <em>Houston, TX</em></span><span class="yr">2017</span></li>
+          <li><span class="ti">Appetite for Construction: Federal MegaProjects — <em>Construction SuperConference</em></span><span class="yr">2016</span></li>
+        </ul>
+      </div>
+
+      <div class="ins-col reveal d1">
+        <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h8"/></svg> Selected publications</h3>
+        <ul class="ins-list">
+          <li><span class="ti">Mandatory E-Verify for PA Construction Employers — <em>Breaking Ground</em></span><span class="yr">2020</span></li>
+          <li><span class="ti">FERC Order 841: Removing Barriers to Electric Storage in Wholesale Power Markets — <em>North American Smart Energy Week (poster; with D. Craig, B. DiLucente &amp; S. Germany)</em></span><span class="yr">2020</span></li>
+          <li><span class="ti">Historic Preservation — <em>General Building Contractors Association (with Marc Furman)</em></span><span class="yr">2018</span></li>
+          <li><span class="ti">FERC Integrates Energy Storage into Wholesale Markets — <em>Client Alert</em></span><span class="yr">2018</span></li>
+          <li><span class="ti">The PA State Construction Notices Directory — <em>Developing Pittsburgh</em></span><span class="yr">2017</span></li>
+          <li><span class="ti">PA Overhauls Mechanics' Lien Law — <em>Breaking Ground</em></span><span class="yr">2014</span></li>
+          <li><span class="ti">One Call and Bilt-Rite: Can They Be Reconciled? — <em>Breaking Ground</em></span><span class="yr">2008</span></li>
+          <li><span class="ti">Nachfrist Notice &amp; Avoidance Under the CISG — <em>U. Pitt. J. of Law &amp; Commerce</em></span><span class="yr">1999</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section section--white" id="contact" aria-labelledby="contact-h" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Immediate, confidential support</span>
+        <h2 id="contact-h" class="display">Discuss your matter with the firm’s owner.</h2>
+        <p class="ci-lead">Protect your contract rights, secure your claims, audit your exposure before signing, or address a sensitive dispute — directly with the owner.</p>
+
+        <div class="ci-list">
+          <div class="ci-row">
+            <span class="ci-ic" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><span class="ci-lbl">Direct line</span><a href="tel:+14126072968">412.607.2968</a></div>
+          </div>
+          <div class="ci-row">
+            <span class="ci-ic" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <div><span class="ci-lbl">Email</span><a href="mailto:eric@kimbelaw.com">eric@kimbelaw.com</a></div>
+          </div>
+          <div class="ci-row">
+            <span class="ci-ic" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <div><span class="ci-lbl">Office</span><span class="v">3271 McCully Road, Allison Park, PA 15101</span></div>
+          </div>
+        </div>
+      </div>
+
+      <form class="form reveal d1" id="contactForm" novalidate aria-describedby="form-note form-fineprint">
+        <fieldset>
+          <legend>Request a consultation</legend>
+          <p class="form-note" id="form-note">Fields marked <span class="req" aria-hidden="true">*</span> are required.</p>
+          <div class="form-error" id="formError" role="alert" aria-live="assertive"></div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="f-name">Your name <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Full name" required aria-required="true" />
+            </div>
+            <div class="field">
+              <label for="f-org">Company / organization</label>
+              <input id="f-org" name="organization" type="text" autocomplete="organization" placeholder="Optional" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required aria-required="true" />
+            </div>
+            <div class="field">
+              <label for="f-matter">Matter type</label>
+              <select id="f-matter" name="matter">
+                <option>Business / commercial dispute</option>
+                <option>Construction — contract or claim</option>
+                <option>Energy / nuclear / renewables</option>
+                <option>Federal government contracting</option>
+                <option>Technology, IT &amp; AI</option>
+                <option>Real estate</option>
+                <option>Private / personal dispute</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-msg">How can we help? <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="f-msg" name="message" rows="4" placeholder="Briefly describe your matter, timeline, or any urgent deadlines." required aria-required="true"></textarea>
+          </div>
+
+          <!-- Honeypot: positioned off-screen; real people never see or fill it, automated bots do -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="f-contact-url">Leave this field blank</label>
+            <input id="f-contact-url" name="contact_url" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <!-- Human verification -->
+          <div class="field captcha-field">
+            <label for="f-human">Human verification: <span id="captchaQ">what is 3 + 4?</span> <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-human" name="human_check" type="text" inputmode="numeric" autocomplete="off" placeholder="Type the answer" required aria-required="true" aria-describedby="captcha-help" />
+            <span class="captcha-help" id="captcha-help">A quick check to confirm you're human and help stop spam.</span>
+          </div>
+
+          <button type="submit" class="btn btn-gold" id="submitBtn">
+            Send secure inquiry
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+          </button>
+          <p class="fineprint" id="form-fineprint">This form opens your email client to send to eric@kimbelaw.com. Submission of this form does not create an attorney-client relationship. Do not include confidential or time-sensitive information until an attorney-client relationship has been established with the firm in writing.</p>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Kimbel Law Offices — home">
+          <span class="monogram" aria-hidden="true">K</span>
+          <span class="brand-name"><span class="n">KIMBEL</span><span class="t">Law Offices</span></span>
+        </a>
+        <p>Tailored legal, project, deal, and consulting services for complex business, energy, construction, and technology matters — and the private disputes that demand discretion.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer">
+        <h2>Navigate</h2>
+        <a href="#difference">The Firm</a>
+        <a href="#practice">Practice Areas</a>
+        <a href="#experience">Experience</a>
+        <a href="#attorney">Attorney</a>
+        <a href="#insights">Speaking &amp; Writing</a>
+      </nav>
+
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <a href="tel:+14126072968">412.607.2968</a>
+        <a href="mailto:eric@kimbelaw.com">eric@kimbelaw.com</a>
+        <p>3271 McCully Road<br/>Allison Park, PA 15101</p>
+        <p>Licensed in PA · TX · WV</p>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <p class="disc">
+        <strong>Attorney Advertising.</strong> The information on this website is provided for general informational purposes only and does not constitute legal advice or a solicitation for any specific matter. Prior results do not guarantee or predict a similar outcome; every matter depends on its own facts and circumstances. Transmission of information to or from this site, including through the contact form or by email, does not create an attorney-client relationship, and you should not send confidential information or time-sensitive information until such a relationship has been established in writing with the firm. Kimbel Law Offices is licensed to practice in Pennsylvania, Texas, and West Virginia; in other jurisdictions the firm associates with local counsel or appears pro hac vice as permitted.
+      </p>
+      <div class="copy">
+        <span>© 2026 Kimbel Law Offices. All rights reserved.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Header background on scroll */
+  var header = document.getElementById('header');
+  var onScroll = function(){
+    if(window.scrollY > 24){ header.classList.add('scrolled'); }
+    else{ header.classList.remove('scrolled'); }
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* Mobile drawer (with inert when closed + Escape to close) */
+  var toggle = document.getElementById('menuToggle');
+  var drawer = document.getElementById('drawer');
+  var setDrawer = function(open){
+    drawer.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if('inert' in drawer){ drawer.inert = !open; }
+  };
+  setDrawer(false);
+  toggle.addEventListener('click', function(){ setDrawer(!drawer.classList.contains('open')); });
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setDrawer(false); }); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && drawer.classList.contains('open')){ setDrawer(false); toggle.focus(); }
+  });
+
+  /* Scroll reveal (progressive enhancement) */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var revealEls = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Accessible contact form -> validate, announce errors, then mailto */
+  var form = document.getElementById('contactForm');
+  var errBox = document.getElementById('formError');
+  var val = function(id){ var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+  var emailOk = function(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); };
+
+  /* Human-verification: a random arithmetic question generated client-side, rotated after each failure */
+  var captchaAnswer = 0, captchaQ = document.getElementById('captchaQ');
+  var setCaptcha = function(){
+    var a = Math.floor(Math.random()*9)+1, b = Math.floor(Math.random()*9)+1;
+    captchaAnswer = a + b;
+    if(captchaQ){ captchaQ.textContent = 'what is ' + a + ' + ' + b + '?'; }
+  };
+  setCaptcha();
+
+  var clearInvalid = function(){
+    ['f-name','f-email','f-msg','f-human'].forEach(function(id){
+      var el = document.getElementById(id);
+      if(el){ el.setAttribute('aria-invalid','false'); }
+    });
+  };
+
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    clearInvalid();
+
+    /* Honeypot: real people never see or fill this field; a value here means a bot */
+    var hp = document.getElementById('f-contact-url');
+    if(hp && hp.value){
+      errBox.textContent = 'Your submission could not be verified. Please reload the page and try again.';
+      errBox.classList.add('show');
+      return;
+    }
+
+    var name = val('f-name'), org = val('f-org'), email = val('f-email'),
+        matter = val('f-matter'), msg = val('f-msg'), human = val('f-human');
+
+    var problems = [], firstBad = null;
+    if(!name){ problems.push('your name'); document.getElementById('f-name').setAttribute('aria-invalid','true'); firstBad = firstBad || 'f-name'; }
+    if(!email || !emailOk(email)){ problems.push('a valid email address'); document.getElementById('f-email').setAttribute('aria-invalid','true'); firstBad = firstBad || 'f-email'; }
+    if(!msg){ problems.push('a short description of your matter'); document.getElementById('f-msg').setAttribute('aria-invalid','true'); firstBad = firstBad || 'f-msg'; }
+    if(!human || parseInt(human,10) !== captchaAnswer){
+      problems.push('the correct answer to the human-verification question');
+      document.getElementById('f-human').setAttribute('aria-invalid','true');
+      firstBad = firstBad || 'f-human';
+      setCaptcha();                                  // rotate to a fresh question
+      var hEl = document.getElementById('f-human'); if(hEl){ hEl.value = ''; }
+    }
+
+    if(problems.length){
+      var msgText = 'Please add ' + problems.join(', ').replace(/, ([^,]*)$/, ' and $1') + ' before sending.';
+      errBox.textContent = msgText;
+      errBox.classList.add('show');
+      if(firstBad){ document.getElementById(firstBad).focus(); }
+      return;
+    }
+
+    errBox.classList.remove('show');
+    errBox.textContent = '';
+
+    var subject = 'Website inquiry' + (matter ? ' — ' + matter : '') + (name ? ' (' + name + ')' : '');
+    var lines = [
+      'Name: ' + (name || '—'),
+      'Company/Organization: ' + (org || '—'),
+      'Email: ' + (email || '—'),
+      'Matter type: ' + (matter || '—'),
+      '',
+      'Message:',
+      (msg || '—')
+    ];
+    var href = 'mailto:eric@kimbelaw.com'
+      + '?subject=' + encodeURIComponent(subject)
+      + '&body=' + encodeURIComponent(lines.join('\n'));
+    window.location.href = href;
+  });
+})();
+</script>
+
+<script>
+/* ===== Legal AI Engine — interactive demonstration (sample data) ===== */
+(function(){
+  "use strict";
+  var win = document.getElementById('ai-window');
+  if(!win) return;
+  var con = document.getElementById('ai-console');
+  var viz = document.getElementById('ai-viz');
+  var statusEl = document.getElementById('ai-status');
+  var mods = Array.prototype.slice.call(win.querySelectorAll('.ai-mod'));
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var runId = 0, timers = [];
+
+  function clearTimers(){ timers.forEach(clearTimeout); timers = []; }
+  function after(ms, fn){ var t = setTimeout(fn, ms); timers.push(t); return t; }
+  function el(tag, cls, html){ var e = document.createElement(tag); if(cls) e.className = cls; if(html != null) e.innerHTML = html; return e; }
+  function usd(n){ return '$' + Math.round(n).toLocaleString('en-US'); }
+  function num(n){ return Math.round(n).toLocaleString('en-US'); }
+
+  function countUp(node, target, dur, fmt){
+    fmt = fmt || num;
+    if(reduce){ node.textContent = fmt(target); return; }
+    var start = null;
+    function step(ts){
+      if(start === null) start = ts;
+      var p = Math.min(1, (ts - start) / dur);
+      var e = 1 - Math.pow(1 - p, 3);
+      node.textContent = fmt(target * e);
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  var ICON = {
+    high:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>',
+    med:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/></svg>',
+    low:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>'
+  };
+  var LBL = { high:'HIGH', med:'MED', low:'LOW' };
+
+  var DATA = {
+    damages:{
+      lines:['$ init measured-mile productivity model',
+             '\u203a impacted window: Jun\u2013Nov 2023 \u00b7 128 work days',
+             '\u203a baseline 42.0 units/day \u2192 impacted 27.5 units/day',
+             '\u203a regressing productivity loss \u00b7 extended overhead \u00b7 escalation',
+             '\u2713 model converged (R\u00b2 = 0.94)'],
+      sr:'Statistical damage computation complete. Illustrative delay damages total roughly $2.25 million across three components (sample data).',
+      render:function(){
+        viz.appendChild(el('div','ai-vh','Illustrative damage model'));
+        var rows=[['Lost labor productivity',1284000],['Extended field overhead',612500],['Escalation & acceleration',348900]];
+        var total=0; rows.forEach(function(r){ total+=r[1]; });
+        rows.forEach(function(r){
+          var row=el('div','ai-row'); row.appendChild(el('span','rl',r[0]));
+          var v=el('span','rv','$0'); row.appendChild(v); viz.appendChild(row);
+          countUp(v, r[1], 900, usd);
+        });
+        var tr=el('div','ai-row total'); tr.appendChild(el('span','rl','Total exposure (illustrative)'));
+        var tv=el('span','rv','$0'); tr.appendChild(tv); viz.appendChild(tr);
+        countUp(tv, total, 1200, usd);
+        var track=el('div','ai-bar-track'), fill=el('div','ai-bar-fill'); track.appendChild(fill); viz.appendChild(track);
+        if(reduce){ fill.style.width='100%'; } else { after(80,function(){ fill.style.width='100%'; }); }
+      }
+    },
+    risk:{
+      lines:['$ audit EPC agreement \u00b7 rev 4',
+             '\u203a parsing 148 clauses across 22 articles',
+             '\u203a scoring indemnity \u00b7 liability \u00b7 notice \u00b7 LD exposure',
+             '\u2713 10 clause categories mapped'],
+      sr:'Risk heatmap complete. Ten clause categories scored \u2014 three high, four medium, three low risk (sample data).',
+      render:function(){
+        viz.appendChild(el('div','ai-vh','Clause risk heatmap'));
+        var cats=[['Indemnification','high'],['Limitation of Liability','high'],['Notice & Claims','med'],['Change Orders','med'],['Liquidated Damages','high'],['Payment & Retainage','low'],['Termination','med'],['Force Majeure','low'],['Dispute Resolution','med'],['Warranty','low']];
+        var grid=el('div','ai-heat'); viz.appendChild(grid);
+        cats.forEach(function(c,i){
+          var cell=el('div','ai-cell');
+          cell.appendChild(el('span','cn',c[0]));
+          cell.appendChild(el('span','ai-chip '+c[1], ICON[c[1]] + '<span>' + LBL[c[1]] + '</span>'));
+          grid.appendChild(cell);
+          if(reduce){ cell.classList.add('show'); } else after(120 + i*70, function(){ cell.classList.add('show'); });
+        });
+      }
+    },
+    timeline:{
+      lines:['$ reconstruct delay chronology',
+             '\u203a ingesting daily reports \u00b7 RFIs \u00b7 notices',
+             '\u203a aligning events to as-planned CPM',
+             '\u2713 6 critical events sequenced'],
+      sr:'Timeline reconstruction complete. Six critical delay events sequenced from Notice to Proceed through substantial completion (sample data).',
+      render:function(){
+        viz.appendChild(el('div','ai-vh','Reconstructed delay chronology'));
+        var evs=[['Mar 3','Notice to Proceed'],['May 18','Differing site condition discovered'],['Jun 21','RFI response delay \u2014 37 days'],['Aug 2','Partial work suspension'],['Sep 15','Resumption & recovery plan'],['Dec 9','Substantial completion']];
+        var tl=el('div','ai-tl'); tl.appendChild(el('div','ai-tl-track')); viz.appendChild(tl);
+        evs.forEach(function(ev,i){
+          var row=el('div','ai-tl-ev');
+          row.appendChild(el('span','dot'));
+          row.appendChild(el('span','d',ev[0]));
+          row.appendChild(el('span','t',ev[1]));
+          tl.appendChild(row);
+          if(reduce){ row.classList.add('show'); } else after(140 + i*130, function(){ row.classList.add('show'); });
+        });
+      }
+    },
+    review:{
+      lines:['$ ingest project record set',
+             '\u203a 1,248 pages \u00b7 312 documents',
+             '\u203a classifying privilege \u00b7 obligations \u00b7 deadlines',
+             '\u2713 triage complete'],
+      sr:'Document review complete. 1,248 pages triaged \u2014 37 privileged, 84 key obligations, 12 deadlines, 206 responsive (sample data).',
+      render:function(){
+        viz.appendChild(el('div','ai-vh','Record triage'));
+        var scan=el('div','ai-scan');
+        var sl=el('div','sl','<span>scanning record set\u2026</span><span class="sc">0 / 1,248</span>'); scan.appendChild(sl);
+        var track=el('div','ai-bar-track'), fill=el('div','ai-bar-fill'); track.appendChild(fill); scan.appendChild(track);
+        viz.appendChild(scan);
+        var sc=sl.querySelector('.sc');
+        countUp(sc, 1248, 1100, function(x){ return num(x) + ' / 1,248'; });
+        if(reduce){ fill.style.width='100%'; } else after(80, function(){ fill.style.width='100%'; });
+        var flags=[[37,'Privileged'],[84,'Key obligations'],[12,'Deadlines'],[206,'Responsive']];
+        var fg=el('div','ai-flags'); viz.appendChild(fg);
+        flags.forEach(function(f,i){
+          var card=el('div','ai-flag'); var n=el('div','fn','0'); card.appendChild(n); card.appendChild(el('div','fl',f[1])); fg.appendChild(card);
+          if(reduce){ n.textContent=num(f[0]); } else after(500 + i*90, function(){ countUp(n, f[0], 800); });
+        });
+      }
+    },
+    authority:{
+      lines:['$ search controlling authority',
+             '\u203a jurisdiction: federal + PA / TX / WV',
+             '\u203a ranking statutes \u00b7 board decisions \u00b7 clause precedent',
+             '\u2713 5 topic clusters ranked'],
+      sr:'Authority ranking complete. Five topic clusters ranked by relevance (sample data).',
+      render:function(){
+        viz.appendChild(el('div','ai-vh','Ranked topic clusters'));
+        var rows=[['Measured-mile methodology \u2014 admissibility',96],['REA vs. certified claim \u2014 timing & certification',91],['No-damages-for-delay \u2014 enforceability & exceptions',88],["Mechanics' lien \u2014 perfection window",82],['Cardinal change \u2014 scope threshold',77]];
+        var wrap=el('div','ai-auth'); viz.appendChild(wrap);
+        rows.forEach(function(r,i){
+          var row=el('div','ai-auth-row');
+          var lab=el('div','al','<span>' + r[0] + '</span><span class="ap">0%</span>'); row.appendChild(lab);
+          var track=el('div','ai-bar-track'), fill=el('div','ai-bar-fill'); track.appendChild(fill); row.appendChild(track);
+          wrap.appendChild(row);
+          var ap=lab.querySelector('.ap');
+          if(reduce){ fill.style.width=r[1]+'%'; ap.textContent=r[1]+'%'; }
+          else after(120 + i*110, function(){ fill.style.width=r[1]+'%'; countUp(ap, r[1], 900, function(x){ return Math.round(x) + '%'; }); });
+        });
+      }
+    }
+  };
+
+  function typeLines(lines, id, done){
+    var i=0;
+    (function next(){
+      if(id !== runId) return;
+      if(i >= lines.length){ after(180, done); return; }
+      var raw=lines[i++];
+      var line=el('div', 'ln' + (raw.charAt(0) === '\u2713' ? ' ok' : ''));
+      line.textContent=raw;
+      con.appendChild(line);
+      con.scrollTop=con.scrollHeight;
+      requestAnimationFrame(function(){ line.classList.add('show'); });
+      after(200, next);
+    })();
+  }
+
+  function run(mod){
+    runId++; var id=runId; clearTimers();
+    con.innerHTML=''; viz.innerHTML='';
+    var d=DATA[mod]; if(!d) return;
+    statusEl.textContent='Running module\u2026';
+    if(reduce){
+      d.lines.forEach(function(l){
+        var line=el('div','ln show' + (l.charAt(0) === '\u2713' ? ' ok' : ''));
+        line.textContent=l; con.appendChild(line);
+      });
+      d.render();
+      statusEl.textContent=d.sr;
+    } else {
+      typeLines(d.lines, id, function(){ if(id !== runId) return; d.render(); statusEl.textContent=d.sr; });
+    }
+  }
+
+  mods.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      mods.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      run(btn.getAttribute('data-mod'));
+    });
+  });
+
+  var started=false;
+  function start(){ if(started) return; started=true; run('damages'); }
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ start(); io.disconnect(); } });
+    }, {threshold:0.25});
+    io.observe(win);
+  } else {
+    start();
+  }
+})();
+</script>
+</body>
+</html>
